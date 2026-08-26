@@ -1,0 +1,5 @@
+# Robots.txt for DigiDuniya Digital Services (www.digiduniya.com)
+User-agent: *
+Allow: /
+
+Sitemap: https://www.digiduniya.com/sitemap.xml
